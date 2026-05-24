@@ -25,7 +25,10 @@ function About() {
             A little <em className="text-gradient not-italic">love letter</em> to childhood
           </h1>
           <p className="mt-6 text-lg text-muted-foreground leading-relaxed">
-            Guglu Muglu began in 2019 with a simple question — why can't kids clothing be as joyful as the kids who wear it? Today we're a tiny studio of designers, mothers, and dreamers crafting heirloom pieces that grow with your little ones.
+            Founded in 2022 by Chahat Narula, Guglu Muglu was born from a simple dream — to create stylish, comfortable, and joyful clothing for little ones.
+          </p>
+          <p className="mt-4 text-lg text-muted-foreground leading-relaxed">
+            At Guglu Muglu, we believe childhood is magical, full of colors, laughter, and endless adventures. Every outfit we design is made with love, keeping in mind the comfort of kids and the trust of parents.
           </p>
         </motion.div>
         <motion.div
@@ -88,6 +91,37 @@ function About() {
             ))}
           </div>
         </div>
+      </section>
+
+      {/* Vision & Mission */}
+      <section className="py-24 mx-auto max-w-7xl px-6 grid md:grid-cols-2 gap-12">
+        <motion.div
+          initial={{ opacity:  0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          className="bg-secondary/40 rounded-[2.5rem] p-10"
+        >
+          <h2 className="font-display font-black text-4xl md:text-5xl mb-6">
+            Vision <em className="text-gradient not-italic">Statement</em>
+          </h2>
+          <p className="text-muted-foreground leading-relaxed text-lg">
+            To become a trusted and loved kids wear brand that brings happiness, comfort, and confidence to every child through stylish, high-quality, and thoughtfully designed clothing.
+          </p>
+        </motion.div>
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ delay: 0.15 }}
+          className="bg-secondary/40 rounded-[2.5rem] p-10"
+        >
+          <h2 className="font-display font-black text-4xl md:text-5xl mb-6">
+            Mission <em className="text-gradient not-italic">Statement</em>
+          </h2>
+          <p className="text-muted-foreground leading-relaxed text-lg">
+            At Guglu Muglu, our mission is to create comfortable, trendy, and premium-quality kids wear that celebrates the joy of childhood. We are committed to combining soft fabrics, playful designs, and excellent craftsmanship to ensure every child feels happy, confident, and free to explore their world with comfort and style.
+          </p>
+        </motion.div>
       </section>
 
       {/* Image strip */}
