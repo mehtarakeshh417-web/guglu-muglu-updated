@@ -114,6 +114,7 @@ function RootComponent() {
         <Outlet />
       </main>
       <SiteFooter />
+      <FloatingWhatsApp />
     </QueryClientProvider>
   );
 }
