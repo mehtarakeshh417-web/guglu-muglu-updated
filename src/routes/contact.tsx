@@ -30,9 +30,10 @@ function Contact() {
       <section className="pb-32 mx-auto max-w-6xl px-6 grid lg:grid-cols-3 gap-8">
         <div className="lg:col-span-1 space-y-4">
           {[
-            { Icon: Mail, t: "Email", d: "hello@guglumuglu.com" },
-            { Icon: Phone, t: "Call us", d: "+91 80 1234 5678" },
-            { Icon: MapPin, t: "Studio", d: "12 Lavelle Road, Bangalore" },
+            { Icon: Mail, t: "Email", d: "info@guglumuglu.in" },
+            { Icon: Mail, t: "For any complaints", d: "help@guglumuglu.in" },
+            { Icon: Phone, t: "Call us", d: "78887-01655, 6284343809" },
+            { Icon: MapPin, t: "Address", d: "132-B, 7th Floor, Gopals Tower, Rajindra Place, New Delhi 110008" },
           ].map(({ Icon, t, d }, i) => (
             <motion.div
               key={t}
